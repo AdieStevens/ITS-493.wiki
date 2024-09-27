@@ -7,7 +7,11 @@ In this class we go over advanced topics in cyber security. Below are the topics
 * [[ Vulnerability Scanning with Nikto ]] 
 * [[ File Inclusion Vulnerabilities ]] 
 * [[ Command Injection Vulnerabilities ]]
+* [[ Exploiting Bifur ]]
 
+**Module 3**
+
+* [[ Single Port Tunneling ]] 
 
 
 
