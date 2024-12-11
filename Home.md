@@ -15,5 +15,6 @@ In this class we go over advanced topics in cyber security. Below are the topics
 
 **LC Activity**
 
+* [[ CVE-2021-3560 ]] 
 
 
